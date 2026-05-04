@@ -1,0 +1,37 @@
+<h1>I LOVE YOU ❤️❤️❤️</h1>
+
+<script>
+let text = "I LOVE YOU ❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️\n\nTerimakasih ya sayang... ❤️\n\nDari sekian banyak orang, kamu yang paling spesial buat aku 💕\n\nAku seneng banget bisa kenal kamu, bisa deket sama kamu 😳\n\nSemoga kita bisa terus bareng ya... 🫶✨\n\nI LOVE YOU ❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️";
+let i = 0;
+
+function mulai() {
+  document.getElementById("pesan").innerHTML = "";
+  i = 0;
+  ketik();
+}
+
+function ketik() {
+  if (i < text.length) {
+    document.getElementById("pesan").innerHTML += text.charAt(i);
+    i++;
+    setTimeout(ketik, 35);
+  }
+}
+
+// LOVE SUPER BANYAK
+function loveJatuh() {
+  const love = document.createElement("div");
+  love.classList.add("love");
+  love.innerHTML = "❤️❤️";
+  love.style.left = Math.random() * 100 + "vw";
+  love.style.fontSize = (Math.random() * 20 + 20) + "px";
+  love.style.animationDuration = (Math.random() * 2 + 2) + "s";
+  document.body.appendChild(love);
+
+  setTimeout(() => {
+    love.remove();
+  }, 4000);
+}
+
+setInterval(loveJatuh, 150);
+</script>
